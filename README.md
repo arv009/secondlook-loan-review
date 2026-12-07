@@ -4,7 +4,7 @@
 
 A Group 3 Capstone Project for Uplift Code Camp, Python for Data and AI (Batch 3).
 
-**Live app:** https://group3capstone-secondlook.streamlit.app · **Written summary:** [docs/SecondLook - Summary.pdf](docs/SecondLook%20-%20Summary.pdf)
+**Live app:** https://group3capstone-secondlook.streamlit.app
 
 ## Problem
 
